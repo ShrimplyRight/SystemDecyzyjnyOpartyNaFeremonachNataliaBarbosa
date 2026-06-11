@@ -7,17 +7,21 @@
 			"files": [
 				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Scent_Based/Blueprints/AISystem/Pheromones/BP_ScentMarker.uasset",
 				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Scent_Based/Blueprints/AISystem/Pheromones/BPC_ScentDropper.uasset",
-				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Scent_Based/Blueprints/AISystem/Pheromones/BTS_CheckScent.uasset",
 				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/__ExternalActors__/Scent_Based/Lvl_Horror/7/FH/9UJRQAW691APCI078WLPC6.uasset",
-				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Variant_Horror/Blueprints/Light/BP_HorrorLight.uasset",
-				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Variant_Horror/Blueprints/Light/Assets/Materials/LF_Flicker.uasset",
-				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Variant_Horror/Blueprints/Light/Assets/Materials/MI_FlickeringLight.uasset",
 				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Scent_Based/Blueprints/AISystem/AI_Enemy/BT_Enemy.uasset",
 				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Scent_Based/Blueprints/AISystem/AITasks/BTS_CheckScent.uasset",
 				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Scent_Based/Blueprints/AISystem/AITasks/BTT_RandomPatrol.uasset",
-				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Scent_Based/Blueprints/AISystem/BP_FirstPersonCharacter1.uasset",
 				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Scent_Based/Blueprints/AISystem/Enemy_Ai.uasset",
-				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Scent_Based/Blueprints/AISystem/AI_Enemy/AIC_Enemy.uasset"
+				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Scent_Based/Blueprints/AISystem/AI_Enemy/AIC_Enemy.uasset",
+				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/__ExternalActors__/Scent_Based/Lvl_Horror/C/VP/AF3GKGRE5PBRL8EC35MANS.uasset",
+				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/__ExternalActors__/Scent_Based/Lvl_Horror/1/MD/P3WEM78TN6GP0GNGML8HNW.uasset",
+				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/__ExternalActors__/Scent_Based/Lvl_Horror/8/V3/KDCPR62BCDDCIA30KISG6H.uasset",
+				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Scent_Based/Blueprints/AISystem/Pheromones/BP_PheromoneManager.uasset",
+				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Scent_Based/Blueprints/AISystem/Pheromones/BTS_CheckScent.uasset",
+				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Variant_Horror/Blueprints/Light/BP_HorrorLight.uasset",
+				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Variant_Horror/Blueprints/Light/Assets/Materials/LF_Flicker.uasset",
+				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Variant_Horror/Blueprints/Light/Assets/Materials/MI_FlickeringLight.uasset",
+				"D:/SystemDecyzyjnyOpartyNaFeremonachNataliaBarbosa/SystemDecyzyjny/Content/Scent_Based/Blueprints/AISystem/BP_FirstPersonCharacter1.uasset"
 			]
 		}
 	]
