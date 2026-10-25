@@ -1,8 +1,0 @@
-[20204:27220:0617/123644.379:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[20204:28984:0617/123644.671:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[20204:27220:0617/123644.796:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[20204:27220:0617/123653.081:ERROR:device_event_log_impl.cc(196)] [12:36:52.097] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
-[17644:26880:0617/123653.094:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-C815584AB447036D1E189F93AADAEB51 will be ignored
-[20204:16228:0617/123653.896:ERROR:cast_crl.cc(443)] CRL - Verification failed.
-[20204:16228:0617/134854.543:ERROR:cast_crl.cc(443)] CRL - Verification failed.
-[20204:27220:0617/143055.288:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
